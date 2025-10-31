@@ -1,0 +1,16 @@
+{
+  "short_name": "WhatsForm",
+  "name": "WhatsForm: Your Business. Inside WhatsApp.",
+  "description": "A powerful presentation showcasing how WhatsForm transforms WhatsApp into a business command center with forms, workflows, and automation.",
+  "icons": [
+    {
+      "src": "https://whatsform.in/logo/whatsform.png",
+      "type": "image/png",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#12121a",
+  "background_color": "#000000"
+}
